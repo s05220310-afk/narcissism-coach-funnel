@@ -154,7 +154,7 @@ const score=()=>G.map(([a,b,name,label])=>{let t=0;for(let k=a;k<b;k++)t+=(S.a['
 const result=()=>{const r=score(),top=[...r].sort((x,y)=>y.v-x.v)[0];return{r,top,name:top.v<1?'Few signs so far':top.name}};
 const back=()=>go(()=>{S.i=H.pop()});
 const ans=(id,v)=>{S.a[id]=v;track('answer',{slideId:id,value:v})};
-const logo=h=>`<b class="logo"><img src="images/logo.png" alt="No More Narc" width="184" height="22" style="display:block;width:auto;height:22px;border-radius:0"></b>`;
+const logo=h=>`<b class="logo"><img src="images/logo.png" alt="No More Narc" width="184" height="22" style="display:block;margin:0 auto;width:auto;height:22px;border-radius:0"></b>`;
 const img=(src,cls)=>`<img ${cls?`class="${cls}"`:''} src="${src}" alt="" onerror="this.style.display='none'">`;
 const fixbtn=(l,dis)=>`<div class="spacer"></div><div class="fix"><div><button class="btn" id="nx" ${dis?'disabled':''}>${l}</button></div></div>`;
 const opts=(o,sel)=>o.map(([l,i,v])=>`<div class="opt${[].concat(sel||[]).includes(v)?' on':''}" data-v="${v}" role="button" tabindex="0">${i?`<span class="ic">${i}</span>`:''}<span class="tx">${l}</span><span class="ind"></span></div>`).join('');
