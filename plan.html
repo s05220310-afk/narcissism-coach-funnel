@@ -2,7 +2,7 @@
 <html lang="en"><head><meta name="robots" content="noindex"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Your Narcissistic Abuse Recovery Plan</title>
-<link rel="icon" href="images/favicon.png">
+<link rel="icon" href="images/favicon.png"><link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
 <style>
 :root{--bg:#FAF6EC;--fg:#434C57;--card:#fff;--body:#4A5863;--muted:#6d94b2;--border:#E4DCCB;--green:#1F6F5C;--err:#b42335;--track:#E4DCCB;--r:16px;--rl:24px;--div:#d8e0e5}
@@ -164,7 +164,7 @@ h2{font-size:34px;line-height:1.2;margin:56px 0 20px}
 .mob{display:none!important}.foot{margin-bottom:32px}
 </style><link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet"><style>h1,h2{font-family:'Libre Baskerville',Georgia,serif;font-weight:700;letter-spacing:-.01em}</style></head>
 <body>
-<header class="top"><div class="pc"><b class="logo">No More Narc</b><div class="tw"><small class="brand">Discount is reserved for:</small><span class="dg" id="hd">10:00</span><button class="pbtn" data-go>GET MY PLAN</button></div></div></header>
+<header class="top"><div class="pc"><b class="logo"><img src="images/logo.png" alt="No More Narc" width="184" height="16" style="display:block;width:auto;height:16px;border-radius:0"></b><div class="tw"><small class="brand">Discount is reserved for:</small><span class="dg" id="hd">10:00</span><button class="pbtn" data-go>GET MY PLAN</button></div></div></header>
 <main class="pc">
 <div class="cmp" id="cmp"></div>
 <div id="b1"></div>
@@ -240,7 +240,7 @@ function closeCo(){$('#co').classList.remove('show');document.body.style.overflo
 function coEmail(){const p=sel(),b=priceFor(p,0),t=priceFor(p,D.disc),u=n=>n.toFixed(2)+' USD',sv=p.orig-t,pc=Math.round(sv/p.orig*100);
  /* TODO: replace with the buyer's real promo code */
  const PROMO='FG43_M7K2';
- $('#cstep').innerHTML=`<div class="ctop"><button onclick="closeCo()" aria-label="Close" id="cx"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div><b class="clogo">No More Narc</b>
+ $('#cstep').innerHTML=`<div class="ctop"><button onclick="closeCo()" aria-label="Close" id="cx"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div><b class="clogo"><img src="images/logo.png" alt="No More Narc" width="184" height="22" style="display:block;width:auto;height:22px;border-radius:0"></b>
 <div class="res"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2h4"/><path d="M12 14l3-3"/><circle cx="12" cy="14" r="8"/></svg><span id="rt"></span></div>
 <h2 class="jn">Join <em>[number]</em> recovering from narcissistic abuse</h2>
 <div class="ck"><div class="r"><span>Personalised Plan</span><span>${u(p.orig)}</span></div><div class="r red"><span>${Math.round((p.orig-b)/p.orig*100)}% introductory discount</span><span>-${u(p.orig-b)}</span></div>${D.disc?`<div class="r red"><span>Additional 10% discount</span><span>-${u(b-t)}</span></div>`:''}
